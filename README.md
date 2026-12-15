@@ -7,13 +7,17 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Hassan%2DAhmad007">
+  <img src="./assets/profile.jpeg" width="170" alt="Hassan Ahmad Dar" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/Hassan-Ahmad007">
     <img src="https://komarev.com/ghpvc/?username=Hassan-Ahmad007&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
   </a>
-  <a href="mailto:hassanahmaddar516@gmail.com">
+  <a href="mailto:hbutt0525@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-blue?style=flat&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/hassan%2Dahmad%2Ddar%2Da43719388/">
+  <a href="https://www.linkedin.com/in/hassan-ahmad-dar-a43719388/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin" />
   </a>
 </p>
@@ -75,14 +79,13 @@ Beyond development, I am passionate about teaching, mentoring, and contributing 
 
 ## 🚀 Featured Projects
 
-Here are some of the projects I've worked on, combining AI, Machine Learning, and software development.
+### 🔐 PhishGuard
 
-### 1. 🔐 PhishGuard
 **Machine Learning Based Phishing URL Detection**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-black?style=flat&logo=github)](https://github.com/Hassan%2DAhmad007/PhishGuard)
+[GitHub Repository](https://github.com/Hassan-Ahmad007/PhishGuard)
 
-- Developed an offline phishing URL detection system using a dataset of **410,173 URLs**.
+- Developed an offline phishing URL detection system using 410,173 URLs.
 - Extracted 23 lexical and domain based features.
 - Evaluated three Machine Learning models.
 - Selected Random Forest with **92.9% accuracy and 1.3% false positive rate**.
@@ -90,10 +93,11 @@ Here are some of the projects I've worked on, combining AI, Machine Learning, an
 
 **Technologies:** Python, Scikit Learn, Random Forest, Streamlit, Plotly, Pytest.
 
-### 2. ⚖️ LegalAid Pakistan
+### ⚖️ LegalAid Pakistan
+
 **AI Powered Legal Assistant for Pakistani Laws**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-black?style=flat&logo=github)](https://github.com/Hassan%2DAhmad007/LegalAid%2DPakistan)
+[GitHub Repository](https://github.com/Hassan-Ahmad007/LegalAid-Pakistan)
 
 - Developed an English and Urdu AI legal assistant using Retrieval Augmented Generation.
 - Integrated five core Pakistani law books into a searchable knowledge base.
@@ -104,10 +108,11 @@ Here are some of the projects I've worked on, combining AI, Machine Learning, an
 
 **Technologies:** Python, LangChain, FAISS, Llama 3.3, Groq, Whisper, Gradio.
 
-### 3. 👁️ Smart Vision Aid
+### 👁️ Smart Vision Aid
+
 **AI Based Assistive System for Visually Impaired Users**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-black?style=flat&logo=github)](https://github.com/Hassan%2DAhmad007/Smart%2DVision%2DAid%2DIntegration)
+[GitHub Repository](https://github.com/Hassan-Ahmad007/Smart-Vision-Aid-Integration)
 
 - Developed an assistive system combining Computer Vision, voice interaction, and GPS.
 - Implemented real time object detection using YOLOv8.
@@ -117,10 +122,11 @@ Here are some of the projects I've worked on, combining AI, Machine Learning, an
 
 **Technologies:** Python, OpenCV, YOLOv8, Tesseract OCR, Vosk, GPS, Arduino.
 
-### 4. 🌐 Multilingual AI Exam Assistant
+### 🌐 Multilingual AI Exam Assistant
+
 **Multilingual AI Application for Educational Support**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-black?style=flat&logo=github)](https://github.com/Hassan%2DAhmad007/Multilingual%2DAi%2Dexam%2Dassistant)
+[GitHub Repository](https://github.com/Hassan-Ahmad007/Multilingual-Ai-exam-assistant)
 
 - Built an AI assistant that answers educational questions in English, Urdu, Arabic, and Turkish.
 - Integrated Google Gemini for intelligent question answering.
@@ -136,7 +142,7 @@ Here are some of the projects I've worked on, combining AI, Machine Learning, an
 Participated in **9 international AI hackathons**, developing applications involving Generative AI, RAG, LLMs, and AI Agents.
 
 | Project | Competition | Contribution |
-|:---|:---|:---|
+| :--- | :--- | :--- |
 | Vision Draft | IBM BOB Hackathon, Lablab AI | AI powered project planning using GPT 4o and RAG |
 | AI Support Triage Agent | HackerRank AI Hackathon | Automated ticket classification and response generation |
 | Smart AI Tutor | AI Genesis Hackathon, Lablab AI | AI powered learning, quizzes, flashcards, and document analysis |
@@ -153,7 +159,7 @@ Participated in **9 international AI hackathons**, developing applications invol
 ## 🏆 Achievements & Recognition
 
 | Achievement | Recognition |
-|:---|:---|
+| :--- | :--- |
 | 🎓 Academic Excellence | 2nd in BS Computer Science batch, CGPA 3.81/4.00 |
 | 📊 National Assessment | 96th percentile nationwide in HEC national computing skills assessment |
 | 🧩 Harvard CS50x Puzzle Day 2026 | Successfully solved all 10 puzzles |
@@ -179,6 +185,7 @@ Participated in **9 international AI hackathons**, developing applications invol
 I believe knowledge becomes more valuable when it is shared. Teaching has been an important part of my journey, allowing me to contribute to the developer community while strengthening my own technical and communication skills.
 
 ### Stanford University, Code in Place
+
 **Section Leader | October 2026 to November 2026**
 
 - Selected as a volunteer Section Leader for Stanford University's introductory Python course.
@@ -186,6 +193,7 @@ I believe knowledge becomes more valuable when it is shared. Teaching has been a
 - Helped students develop programming fundamentals and problem solving skills.
 
 ### Pak Angels, Generative & Agentic AI Training
+
 **Instructor, Mentor & Hackathon Judge | Cohort 11**
 
 - Taught Generative AI, RAG, and AI Agents to more than 2,000 students.
@@ -194,6 +202,7 @@ I believe knowledge becomes more valuable when it is shared. Teaching has been a
 - Contributed to an initiative involving HEC, NCEAC, iCodeGuru, and Aspire Pakistan.
 
 ### iCodeGuru
+
 **Python Trainer | April 2026 to May 2026**
 
 - Delivered a six week Python course for beginners.
@@ -214,7 +223,7 @@ I believe knowledge becomes more valuable when it is shared. Teaching has been a
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Hassan-Ahmad007&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" width="95%" />
+  <img src="https://gitshine.com/trophy?username=Hassan-Ahmad007&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" width="95%" alt="GitHub Trophies" />
 </p>
 
 ---
@@ -239,15 +248,24 @@ I'm always interested in connecting with researchers, developers, and people wor
 Whether it's research collaboration, technical discussions, or building something meaningful, feel free to reach out.
 
 <p align="center">
-  <a href="mailto:hassanahmaddar516@gmail.com">
+  <a href="mailto:hbutt0525@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/hassan%2Dahmad%2Ddar%2Da43719388/">
+  <a href="https://wa.me/923079794838">
+    <img src="https://img.shields.io/badge/WhatsApp-Contact%20Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/hassan-ahmad-dar-a43719388/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://github.com/Hassan%2DAhmad007">
+  <a href="https://github.com/Hassan-Ahmad007">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
+</p>
+
+<p align="center">
+  <b>Email:</b> hbutt0525@gmail.com  
+  <br/>
+  <b>Phone:</b> +92 307 9794838
 </p>
 
 <p align="center">
